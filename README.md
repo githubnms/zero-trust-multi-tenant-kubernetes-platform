@@ -55,7 +55,8 @@ Kubernetes, Go, Terraform, Istio, Falco. Supporting tools: Argo CD, Kyverno, Pro
 
 ## Progress (V1)
 - [x] Repository structure
-- [ ] Problem statement and design doc
+- [x] Problem statement
+- [ ] design doc
 - [ ] Threat model
 - [ ] Local cluster and GitOps setup
 - [ ] Tenant operator (Go)
